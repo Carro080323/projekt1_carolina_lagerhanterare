@@ -1,0 +1,11 @@
+id,name,category,color,size,desc,price,quantity
+1,Wide Leg Jeans,Byxor,Blå,38,Jeans med vida ben och en bekväm passform i mjuk denim,599.99,12
+2,Oversized Blazer,Jackor,Svart,M,Stilren oversized kavaj med avslappnad passform och klassisk design,899.99,8
+3,Basic T-shirt,Toppar,Vitt,S,Mjuk baströja i bomull med rund halsringning och korta ärmar,129.99,35
+4,Knit Sweater,Stickat,Grå,L,Varm stickad tröja med lång ärm och en mjuk bekväm känsla,399.99,15
+5,Leather Belt,Accessoarer,Brun,One Size,Brunt skärp i konstläder med klassiskt metallspänne,199.99,20
+6,Long Coat,Jackor,Beige,M,Lång beige kappa med knappar och en elegant rak passform,1199.99,4
+7,Satin Dress,Klänningar,Svart,S,Elegant svart klänning i satin med en mjuk glansig yta,499.99,18
+8,Straight Jeans,Byxor,Svart,36,Svarta raka jeans med klassisk passform och bekvämt stretchmaterial,499.99,25
+9,Leather Bag,Accessoarer,Svart,One Size,Svart axelväska i konstläder med justerbar rem och rymligt huvudfack,699.99,7
+10,Zip Hoodie,Toppar,Grå,L,Grå huvtröja med dragkedja och fickor framtill i mjukt bomullsmaterial,449.99,3
